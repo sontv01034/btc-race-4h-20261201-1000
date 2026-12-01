@@ -64,7 +64,7 @@ far under the 25% cap.
 - `main.ts` — the bot (Node 22, erasable TypeScript, standard library only)
 - `vendor/makefun-bars.ts` — the kit's `agent-fun/bars-replay/v1` shim,
   copied byte-for-byte from the bounty kit
-- `LICENSE` — MIT
+- `LICENSE` — MIT (`SPDX-License-Identifier: MIT`)
 
 ## Determinism
 
